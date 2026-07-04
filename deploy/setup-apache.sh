@@ -23,15 +23,19 @@ apache2ctl configtest
 echo "==> Reloading Apache..."
 systemctl reload apache2
 
-echo "==> Reinstalling SSL certificate (redirect enhancement)..."
-certbot install --cert-name athariqbal.com || true
-
-echo "==> Starting app on port 9000..."
+echo "==> Starting app on port 9000 with PM2..."
 cd "$APP_DIR"
-docker compose up -d --build
+npm ci
+npm run build
+if pm2 describe portfolio > /dev/null 2>&1; then
+  pm2 reload ecosystem.config.cjs --update-env
+else
+  pm2 start ecosystem.config.cjs
+fi
+pm2 save
 
 echo ""
 echo "Done. Verify:"
-echo "  curl -I http://athariqbal.com    # should 301 -> https"
-echo "  curl -I https://athariqbal.com   # should 200"
-echo "  curl -I http://127.0.0.1:9000    # app direct"
+echo "  curl -I http://athariqbal.com"
+echo "  curl -I https://athariqbal.com"
+echo "  curl -I http://127.0.0.1:9000"

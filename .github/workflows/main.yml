@@ -45,3 +45,10 @@ jobs:
             pm2 save
             sleep 2
             curl -f http://127.0.0.1:9000 || (pm2 logs portfolio --lines 30 --nostream && exit 1)
+
+            sudo cp deploy/apache/portfolio.conf /etc/apache2/sites-available/
+            sudo cp deploy/apache/portfolio-le-ssl.conf /etc/apache2/sites-available/
+            sudo a2enmod proxy proxy_http rewrite ssl headers 2>/dev/null || true
+            sudo a2ensite portfolio.conf portfolio-le-ssl.conf
+            sudo apache2ctl configtest
+            sudo systemctl reload apache2
