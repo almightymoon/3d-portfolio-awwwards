@@ -49,6 +49,8 @@ jobs:
             sudo cp deploy/apache/portfolio.conf /etc/apache2/sites-available/
             sudo cp deploy/apache/portfolio-le-ssl.conf /etc/apache2/sites-available/
             sudo a2enmod proxy proxy_http rewrite ssl headers 2>/dev/null || true
+            sudo rm -f /etc/apache2/sites-enabled/portfolio.conf
+            sudo rm -f /etc/apache2/sites-enabled/portfolio-le-ssl.conf
             sudo a2ensite portfolio.conf portfolio-le-ssl.conf
             sudo apache2ctl configtest
             sudo systemctl reload apache2
