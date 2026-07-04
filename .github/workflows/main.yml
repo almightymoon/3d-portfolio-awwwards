@@ -50,8 +50,9 @@ jobs:
             
             # Change directory to project directory
             cd /var/www/3d-portfolio-awwwards/
+            git pull 
             npm i -f 
             npm run build
-            npm run start
+            pm2 start portfolio 
 
             
