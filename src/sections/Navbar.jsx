@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { socials } from "../constants";
+import CvDownloadButton from "../components/CvDownloadButton";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { Link } from "react-scroll";
@@ -124,9 +125,16 @@ const Navbar = () => {
         >
           <div className="font-light">
             <p className="tracking-wider text-white/50">E-mail</p>
-            <p className="text-xl tracking-widest lowercase text-pretty">
-              JohnDoe@gmail.com
-            </p>
+            <a
+              href="mailto:atharquilmoon@gmail.com"
+              className="text-xl tracking-widest lowercase text-pretty text-white/90 hover:text-white transition-colors duration-300"
+            >
+              atharquilmoon@gmail.com
+            </a>
+          </div>
+          <div className="font-light">
+            <p className="mb-4 tracking-wider text-white/50">Resume</p>
+            <CvDownloadButton className="!px-6 !py-3 !text-xs" />
           </div>
           <div className="font-light">
             <p className="tracking-wider text-white/50">Social Media</p>

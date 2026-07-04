@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#151515"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect x="48" y="48" width="1104" height="579" rx="24" fill="#111" stroke="#2a2a2a" stroke-width="2"/>
+  <circle cx="1020" cy="120" r="70" fill="url(#accent)" opacity="0.15"/>
+  <text x="96" y="140" fill="#f5f5f5" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">Microservice Starter</text>
+  <text x="96" y="190" fill="#22d3ee" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="6">FASTAPI · NEXT.JS · K8S</text>
+  <line x1="96" y1="220" x2="420" y2="220" stroke="#22d3ee" stroke-width="3" opacity="0.8"/>
+  <text x="96" y="290" fill="#a3a3a3" font-family="monospace" font-size="20">POST /api/v1/orders   201 Created</text>
+       <text x="96" y="330" fill="#737373" font-family="monospace" font-size="20">GET  /health          200 OK</text>
+       <text x="96" y="370" fill="#737373" font-family="monospace" font-size="20">docker compose up -d postgres redis</text>
+       <rect x="96" y="420" width="280" height="120" rx="12" fill="#1a1a1a" stroke="#333"/>
+       <text x="120" y="460" fill="#e5e5e5" font-family="Arial" font-size="18">Next.js UI</text>
+       <rect x="400" y="420" width="280" height="120" rx="12" fill="#1a1a1a" stroke="#333"/>
+       <text x="424" y="460" fill="#e5e5e5" font-family="Arial" font-size="18">FastAPI Service</text>
+       <rect x="704" y="420" width="280" height="120" rx="12" fill="#1a1a1a" stroke="#333"/>
+       <text x="728" y="460" fill="#e5e5e5" font-family="Arial" font-size="18">PostgreSQL + Redis</text>
+</svg>

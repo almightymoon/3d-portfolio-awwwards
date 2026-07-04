@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#151515"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect x="48" y="48" width="1104" height="579" rx="24" fill="#111" stroke="#2a2a2a" stroke-width="2"/>
+  <path d="M900 500 Q980 420 1060 500" fill="none" stroke="#f472b6" stroke-width="2" opacity="0.4"/>
+  <text x="96" y="140" fill="#f5f5f5" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">3D Portfolio</text>
+  <text x="96" y="190" fill="#f472b6" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="6">REACT THREE FIBER · GSAP</text>
+  <line x1="96" y1="220" x2="420" y2="220" stroke="#f472b6" stroke-width="3" opacity="0.8"/>
+  <circle cx="600" cy="390" r="120" fill="none" stroke="#f472b6" stroke-width="3" opacity="0.8"/>
+       <ellipse cx="600" cy="390" rx="180" ry="50" fill="none" stroke="#525252" stroke-width="2"/>
+       <circle cx="520" cy="350" r="18" fill="#f472b6" opacity="0.7"/>
+       <circle cx="680" cy="420" r="12" fill="#ffffff" opacity="0.5"/>
+       <text x="96" y="290" fill="#d4d4d4" font-family="Arial" font-size="20">Scroll-driven 3D hero</text>
+       <text x="96" y="330" fill="#737373" font-family="Arial" font-size="18">Immersive WebGL experience</text>
+       <text x="96" y="560" fill="#a3a3a3" font-family="Arial" font-size="16" letter-spacing="4">AWWWARDS-STYLE PORTFOLIO</text>
+</svg>

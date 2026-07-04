@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#151515"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect x="48" y="48" width="1104" height="579" rx="24" fill="#111" stroke="#2a2a2a" stroke-width="2"/>
+  <circle cx="1040" cy="130" r="55" stroke="#a78bfa" stroke-width="2" fill="none" opacity="0.5"/>
+  <text x="96" y="140" fill="#f5f5f5" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">AI RAG Starter</text>
+  <text x="96" y="190" fill="#a78bfa" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="6">CHROMADB · FASTAPI · LLM</text>
+  <line x1="96" y1="220" x2="420" y2="220" stroke="#a78bfa" stroke-width="3" opacity="0.8"/>
+  <rect x="96" y="260" width="300" height="280" rx="16" fill="#171717" stroke="#333"/>
+       <text x="120" y="300" fill="#a78bfa" font-family="Arial" font-size="16">DOCUMENTS</text>
+       <rect x="120" y="320" width="250" height="18" rx="4" fill="#2a2a2a"/><rect x="120" y="350" width="210" height="18" rx="4" fill="#2a2a2a"/><rect x="120" y="380" width="230" height="18" rx="4" fill="#2a2a2a"/>
+       <rect x="450" y="300" width="300" height="120" rx="16" fill="#171717" stroke="#a78bfa"/>
+       <text x="480" y="345" fill="#f5f5f5" font-family="Arial" font-size="22">Vector Search</text>
+       <text x="480" y="380" fill="#a3a3a3" font-family="monospace" font-size="16">/query · /ingest</text>
+       <rect x="800" y="260" width="300" height="280" rx="16" fill="#171717" stroke="#333"/>
+       <text x="830" y="310" fill="#e5e5e5" font-family="Arial" font-size="20">LLM Response</text>
+       <text x="830" y="360" fill="#d4d4d4" font-family="Arial" font-size="16">Context-aware answers</text>
+       <text x="830" y="400" fill="#737373" font-family="Arial" font-size="14">from your knowledge base</text>
+</svg>

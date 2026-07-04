@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#151515"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect x="48" y="48" width="1104" height="579" rx="24" fill="#111" stroke="#2a2a2a" stroke-width="2"/>
+  <rect x="900" y="90" width="14" height="14" fill="#38bdf8" opacity="0.8"/><rect x="920" y="90" width="14" height="14" fill="#38bdf8" opacity="0.5"/><rect x="940" y="90" width="14" height="14" fill="#38bdf8" opacity="0.3"/>
+  <text x="96" y="140" fill="#f5f5f5" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">K8s GitOps Demo</text>
+  <text x="96" y="190" fill="#38bdf8" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="6">ARGOCD · HELM · KUSTOMIZE</text>
+  <line x1="96" y1="220" x2="420" y2="220" stroke="#38bdf8" stroke-width="3" opacity="0.8"/>
+  <text x="96" y="280" fill="#38bdf8" font-family="monospace" font-size="20">git push → manifest repo</text>
+       <text x="96" y="320" fill="#737373" font-family="monospace" font-size="20">argocd app sync demo-app</text>
+       <rect x="96" y="360" width="220" height="140" rx="14" fill="#111827" stroke="#38bdf8"/>
+       <text x="120" y="405" fill="#f8fafc" font-family="Arial" font-size="18">Argo CD</text>
+       <text x="120" y="440" fill="#94a3b8" font-family="Arial" font-size="14">Auto sync enabled</text>
+       <rect x="360" y="360" width="220" height="140" rx="14" fill="#111827" stroke="#334155"/>
+       <text x="384" y="405" fill="#f8fafc" font-family="Arial" font-size="18">Helm Chart</text>
+       <rect x="624" y="360" width="220" height="140" rx="14" fill="#111827" stroke="#334155"/>
+       <text x="648" y="405" fill="#f8fafc" font-family="Arial" font-size="18">Kustomize</text>
+       <rect x="888" y="360" width="220" height="140" rx="14" fill="#111827" stroke="#334155"/>
+       <text x="912" y="405" fill="#f8fafc" font-family="Arial" font-size="18">Kubernetes</text>
+</svg>

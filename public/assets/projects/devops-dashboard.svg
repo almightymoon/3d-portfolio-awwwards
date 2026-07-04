@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#151515"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect x="48" y="48" width="1104" height="579" rx="24" fill="#111" stroke="#2a2a2a" stroke-width="2"/>
+  <rect x="900" y="80" width="180" height="12" rx="6" fill="#34d399" opacity="0.35"/>
+  <text x="96" y="140" fill="#f5f5f5" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">DevOps Dashboard</text>
+  <text x="96" y="190" fill="#34d399" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="6">PROMETHEUS · NEXT.JS</text>
+  <line x1="96" y1="220" x2="420" y2="220" stroke="#34d399" stroke-width="3" opacity="0.8"/>
+  <rect x="96" y="260" width="1008" height="280" rx="16" fill="#101010" stroke="#2d2d2d"/>
+       <polyline points="140,480 220,420 300,450 380,360 460,390 540,300 620,330 700,250 780,280 860,220 940,260 1020,200" fill="none" stroke="#34d399" stroke-width="4"/>
+       <rect x="140" y="290" width="180" height="90" rx="10" fill="#171717" stroke="#333"/>
+       <text x="160" y="325" fill="#9ca3af" font-family="Arial" font-size="14">CPU</text>
+       <text x="160" y="360" fill="#34d399" font-family="Arial" font-size="28" font-weight="700">42%</text>
+       <rect x="340" y="290" width="180" height="90" rx="10" fill="#171717" stroke="#333"/>
+       <text x="360" y="325" fill="#9ca3af" font-family="Arial" font-size="14">Services Up</text>
+       <text x="360" y="360" fill="#f5f5f5" font-family="Arial" font-size="28" font-weight="700">12/12</text>
+       <rect x="540" y="290" width="180" height="90" rx="10" fill="#171717" stroke="#333"/>
+       <text x="560" y="325" fill="#9ca3af" font-family="Arial" font-size="14">Latency</text>
+       <text x="560" y="360" fill="#fbbf24" font-family="Arial" font-size="28" font-weight="700">86ms</text>
+</svg>

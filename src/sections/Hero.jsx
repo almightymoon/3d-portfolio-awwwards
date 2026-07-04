@@ -12,7 +12,7 @@ and immersive 3D web experiences`;
     <section id="home" className="flex flex-col justify-end min-h-screen">
       <AnimatedHeaderSection
         subTitle={"Build · Deploy · Scale"}
-        title={"Moon"}
+        title={"Athar"}
         text={text}
         textColor={"text-black"}
       />

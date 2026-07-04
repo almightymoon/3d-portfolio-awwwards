@@ -84,8 +84,8 @@ export const projects = [
     description:
       "Full-stack microservice with FastAPI, Next.js, Docker, Kubernetes, Helm, and GitHub Actions CI/CD.",
     href: "https://github.com/almightymoon/microservice-starter",
-    image: "/assets/projects/mobile-accessories-store.jpg",
-    bgImage: "/assets/backgrounds/blanket.jpg",
+    image: "/assets/projects/microservice-starter.png",
+    bgImage: "/assets/projects/microservice-starter.png",
     frameworks: [
       { id: 1, name: "FastAPI" },
       { id: 2, name: "Next.js" },
@@ -100,8 +100,8 @@ export const projects = [
     description:
       "Real-time monitoring dashboard with Next.js, Prometheus metrics, and service health panels.",
     href: "https://github.com/almightymoon/devops-dashboard",
-    image: "/assets/projects/plant-shop.jpg",
-    bgImage: "/assets/backgrounds/curtains.jpg",
+    image: "/assets/projects/devops-dashboard.png",
+    bgImage: "/assets/projects/devops-dashboard.png",
     frameworks: [
       { id: 1, name: "Next.js" },
       { id: 2, name: "Prometheus" },
@@ -115,8 +115,8 @@ export const projects = [
     description:
       "Modular AWS IaC with VPC, EKS, and RDS modules plus Terraform CI validation.",
     href: "https://github.com/almightymoon/terraform-aws-platform",
-    image: "/assets/projects/apple-tech-store.jpg",
-    bgImage: "/assets/backgrounds/map.jpg",
+    image: "/assets/projects/terraform-aws-platform.png",
+    bgImage: "/assets/projects/terraform-aws-platform.png",
     frameworks: [
       { id: 1, name: "Terraform" },
       { id: 2, name: "AWS" },
@@ -130,8 +130,8 @@ export const projects = [
     description:
       "Production RAG API with FastAPI, ChromaDB vector search, and OpenAI-compatible LLMs.",
     href: "https://github.com/almightymoon/ai-rag-starter",
-    image: "/assets/projects/electronics-store.jpg",
-    bgImage: "/assets/backgrounds/poster.jpg",
+    image: "/assets/projects/ai-rag-starter.png",
+    bgImage: "/assets/projects/ai-rag-starter.png",
     frameworks: [
       { id: 1, name: "Python" },
       { id: 2, name: "FastAPI" },
@@ -145,8 +145,8 @@ export const projects = [
     description:
       "ArgoCD GitOps demo with Kustomize overlays, Helm charts, and manifest validation CI.",
     href: "https://github.com/almightymoon/k8s-gitops-demo",
-    image: "/assets/projects/home-decor-store.jpg",
-    bgImage: "/assets/backgrounds/table.jpg",
+    image: "/assets/projects/k8s-gitops-demo.png",
+    bgImage: "/assets/projects/k8s-gitops-demo.png",
     frameworks: [
       { id: 1, name: "ArgoCD" },
       { id: 2, name: "Kustomize" },
@@ -160,8 +160,8 @@ export const projects = [
     description:
       "Awwwards-style 3D portfolio with React Three Fiber, GSAP scroll animations, and Docker deployment.",
     href: "https://github.com/almightymoon/3d-portfolio-awwwards",
-    image: "/assets/projects/game-store.jpg",
-    bgImage: "/assets/backgrounds/curtains.jpg",
+    image: "/assets/projects/3d-portfolio.png",
+    bgImage: "/assets/projects/3d-portfolio.png",
     frameworks: [
       { id: 1, name: "React" },
       { id: 2, name: "Three.js" },

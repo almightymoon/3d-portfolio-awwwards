@@ -10,6 +10,7 @@ const Works = () => {
   const previewRef = useRef(null);
 
   const [currentIndex, setCurrentIndex] = useState(null);
+  const [openMobileIndex, setOpenMobileIndex] = useState(null);
   const text = `Featured projects that have been meticulously
     crafted with passion to drive
     results and impact.`;
@@ -99,6 +100,13 @@ const Works = () => {
     moveY.current(mouse.current.y);
   };
 
+  const handleMobileToggle = (index) => {
+    if (window.innerWidth >= 768) return;
+    setOpenMobileIndex((prev) => (prev === index ? null : index));
+  };
+
+  const isMobileOpen = (index) => openMobileIndex === index;
+
   return (
     <section id="work" className="flex flex-col min-h-screen">
       <AnimatedHeaderSection
@@ -117,8 +125,10 @@ const Works = () => {
             key={project.id}
             id="project"
             className="relative flex flex-col gap-1 py-5 cursor-pointer group md:gap-0"
+            onClick={() => handleMobileToggle(index)}
             onMouseEnter={() => handleMouseEnter(index)}
             onMouseLeave={() => handleMouseLeave(index)}
+            aria-expanded={isMobileOpen(index)}
           >
             {/* overlay */}
             <div
@@ -133,12 +143,21 @@ const Works = () => {
               <h2 className="lg:text-[32px] text-[26px] leading-none">
                 {project.name}
               </h2>
-              <Icon icon="lucide:arrow-up-right" className="md:size-6 size-5" />
+              <Icon
+                icon="lucide:arrow-up-right"
+                className={`md:size-6 size-5 transition-transform duration-300 ${
+                  isMobileOpen(index) ? "rotate-90 md:rotate-0" : ""
+                }`}
+              />
             </div>
             {/* divider */}
             <div className="w-full h-0.5 bg-black/80" />
             {/* framework */}
-            <div className="flex px-10 text-xs leading-loose uppercase transtion-all duration-500 md:text-sm gap-x-5 md:group-hover:px-12">
+            <div
+              className={`px-10 text-xs leading-loose uppercase transtion-all duration-500 md:text-sm gap-x-5 md:group-hover:px-12 ${
+                isMobileOpen(index) ? "flex" : "hidden md:flex"
+              }`}
+            >
               {project.frameworks.map((framework) => (
                 <p
                   key={framework.id}
@@ -149,24 +168,32 @@ const Works = () => {
               ))}
             </div>
             {/* mobile preview image */}
-            <div className="relative flex items-center justify-center px-10 md:hidden h-[400px]">
-              <img
-                src={project.bgImage}
-                alt={`${project.name}-bg-image`}
-                className="object-cover w-full h-full rounded-md brightness-50"
-              />
-              <img
-                src={project.image}
-                alt={`${project.name}-image`}
-                className="absolute bg-center px-14 rounded-xl"
-              />
+            <div
+              className={`relative flex items-center justify-center px-10 md:hidden overflow-hidden transition-all duration-500 ease-in-out ${
+                isMobileOpen(index)
+                  ? "max-h-[420px] opacity-100 mt-2"
+                  : "max-h-0 opacity-0"
+              }`}
+            >
+              <div className="relative flex items-center justify-center w-full h-[400px]">
+                <img
+                  src={project.bgImage}
+                  alt={`${project.name}-bg-image`}
+                  className="object-cover w-full h-full rounded-md brightness-50"
+                />
+                <img
+                  src={project.image}
+                  alt={`${project.name}-image`}
+                  className="absolute bg-center px-14 rounded-xl"
+                />
+              </div>
             </div>
           </div>
         ))}
         {/* desktop Flaoting preview image */}
         <div
           ref={previewRef}
-          className="fixed -top-2/6 left-0 z-50 overflow-hidden border-8 border-black pointer-events-none w-[960px] md:block hidden opacity-0"
+            className="fixed -top-2/6 left-0 z-50 overflow-hidden border-8 border-black pointer-events-none w-[960px] aspect-video md:block hidden opacity-0 bg-black"
         >
           {currentIndex !== null && (
             <img

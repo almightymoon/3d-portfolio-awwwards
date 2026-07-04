@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#151515"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect x="48" y="48" width="1104" height="579" rx="24" fill="#111" stroke="#2a2a2a" stroke-width="2"/>
+  <path d="M980 90 L1040 150 L920 150 Z" fill="#f59e0b" opacity="0.25"/>
+  <text x="96" y="140" fill="#f5f5f5" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700">Terraform AWS Platform</text>
+  <text x="96" y="190" fill="#f59e0b" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="6">VPC · EKS · RDS</text>
+  <line x1="96" y1="220" x2="420" y2="220" stroke="#f59e0b" stroke-width="3" opacity="0.8"/>
+  <rect x="120" y="280" width="960" height="260" rx="18" fill="#0f172a" stroke="#334155"/>
+       <text x="150" y="320" fill="#f59e0b" font-family="Arial" font-size="16" letter-spacing="4">AWS VPC</text>
+       <rect x="170" y="340" width="250" height="160" rx="12" fill="#111827" stroke="#475569"/>
+       <text x="200" y="380" fill="#e2e8f0" font-family="Arial" font-size="18">EKS Cluster</text>
+       <rect x="450" y="340" width="250" height="160" rx="12" fill="#111827" stroke="#475569"/>
+       <text x="480" y="380" fill="#e2e8f0" font-family="Arial" font-size="18">RDS PostgreSQL</text>
+       <rect x="730" y="340" width="250" height="160" rx="12" fill="#111827" stroke="#475569"/>
+       <text x="760" y="380" fill="#e2e8f0" font-family="Arial" font-size="18">GitHub Actions CI</text>
+       <text x="150" y="470" fill="#94a3b8" font-family="monospace" font-size="18">terraform apply -auto-approve</text>
+</svg>
