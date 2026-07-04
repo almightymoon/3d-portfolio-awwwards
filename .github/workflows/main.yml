@@ -1,0 +1,57 @@
+name: Deploy to Server
+
+on:
+  push:
+    branches: ['main', 'master']
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build and deploy
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Verify workflow triggered
+        run: |
+          echo "Workflow triggered on branch ${{ github.ref_name }}"
+          echo "Event: ${{ github.event_name }}"
+
+      - name: Check required secrets
+        run: |
+          if [ -z "${{ secrets.IP }}" ]; then echo "::error::Secret IP is not set"; exit 1; fi
+          if [ -z "${{ secrets.USERNAME }}" ]; then echo "::error::Secret USERNAME is not set"; exit 1; fi
+          if [ -z "${{ secrets.SSH_PRIVATE_KEY }}" ]; then echo "::error::Secret SSH_PRIVATE_KEY is not set"; exit 1; fi
+          echo "All required secrets are present"
+
+      - name: Use nvm with Node.js 20
+        uses: actions/setup-node@v3
+        with:
+          use-nvm: true  # Use nvm to manage Node.js versions
+          node-version: 20  # Specify the desired Node.js version
+
+      - name: Install nvm (if needed)
+        run: |
+          curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
+          source ~/.bashrc  # Source the .bashrc file after installation
+
+      - name: Deploy using ssh
+        uses: appleboy/ssh-action@master
+        with:
+          host: ${{ secrets.IP }}
+          username: ${{ secrets.USERNAME }}
+          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          port: 22
+          script: |
+            #!/bin/bash
+            set -e
+            
+            # Change directory to project directory
+            cd /var/www/3d-portfolio-awwwards/
+            npm i -f 
+            npm run build
+            npm run start
+
+            
