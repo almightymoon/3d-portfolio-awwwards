@@ -11,5 +11,6 @@ export default defineConfig({
     port: 9000,
     host: "127.0.0.1",
     strictPort: true,
+    allowedHosts: ["athariqbal.com", "www.athariqbal.com", "localhost"],
   },
 });
