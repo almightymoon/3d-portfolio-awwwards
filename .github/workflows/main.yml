@@ -2,22 +2,17 @@ name: Deploy to Server
 
 on:
   push:
-    branches: ['main', 'master']
+    branches: ["main", "master"]
   workflow_dispatch:
 
 jobs:
-  build:
+  deploy:
     name: Build and deploy
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
-
-      - name: Verify workflow triggered
-        run: |
-          echo "Workflow triggered on branch ${{ github.ref_name }}"
-          echo "Event: ${{ github.event_name }}"
 
       - name: Check required secrets
         run: |
@@ -26,33 +21,27 @@ jobs:
           if [ -z "${{ secrets.SSH_PRIVATE_KEY }}" ]; then echo "::error::Secret SSH_PRIVATE_KEY is not set"; exit 1; fi
           echo "All required secrets are present"
 
-      - name: Use nvm with Node.js 20
-        uses: actions/setup-node@v3
-        with:
-          use-nvm: true  # Use nvm to manage Node.js versions
-          node-version: 20  # Specify the desired Node.js version
-
-      - name: Install nvm (if needed)
-        run: |
-          curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
-          source ~/.bashrc  # Source the .bashrc file after installation
-
-      - name: Deploy using ssh
-        uses: appleboy/ssh-action@master
+      - name: Deploy via SSH
+        uses: appleboy/ssh-action@v1.2.0
         with:
           host: ${{ secrets.IP }}
           username: ${{ secrets.USERNAME }}
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           port: 22
           script: |
-            #!/bin/bash
             set -e
-            
-            # Change directory to project directory
             cd /var/www/3d-portfolio-awwwards/
-            git pull 
-            npm i -f 
-            npm run build
-            pm2 start portfolio 
 
-            
+            git pull origin main
+            npm ci
+            npm run build
+
+            if pm2 describe portfolio > /dev/null 2>&1; then
+              pm2 reload ecosystem.config.cjs --update-env
+            else
+              pm2 start ecosystem.config.cjs
+            fi
+
+            pm2 save
+            sleep 2
+            curl -f http://127.0.0.1:9000 || (pm2 logs portfolio --lines 30 --nostream && exit 1)
